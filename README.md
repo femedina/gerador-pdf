@@ -2,6 +2,8 @@
 
 Aplicação web para editar HTML em tempo real e exportar o resultado como PDF. Inclui preview ao vivo, tema claro/escuro e download em um clique.
 
+![Página inicial do Gerador de PDF](screenshot.png)
+
 ## Tecnologias
 
 - **React 18** – interface e estado da aplicação
